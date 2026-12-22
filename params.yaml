@@ -1,0 +1,10 @@
+# Paramètres de l'étape "prepare" (découpage train/test)
+prepare:
+  test_size: 0.2        # 20 % des données pour le test
+  random_state: 42      # graine : garantit un découpage reproductible
+
+# Paramètres de l'étape "train" (régression logistique)
+train:
+  C: 1.0                # inverse de la force de régularisation (petit C = régularisation forte)
+  max_iter: 1000        # nombre maximal d'itérations de l'optimiseur
+  random_state: 42
